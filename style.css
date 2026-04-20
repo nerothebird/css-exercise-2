@@ -1,0 +1,173 @@
+/* background */
+body {
+    background-color: #818263;
+}
+
+/* heading */
+h1 {
+    font-size: 50px;
+    text-align: center;
+    font-family: fantasy;
+    color: #D6CE93;
+}
+
+/* separation lines */
+.green {
+    border: none;
+    border-top: 10px dotted #D6CE93;
+    margin: 0px;
+}
+.pink {
+    border: none;
+    border-top: 10px dotted #AE6965;
+    margin: 0px;
+    background-color: #D6CE93;
+}
+.lightpink {
+    border: none;
+    border-top: 10px dotted #AE6965;
+    margin: 0px;
+    background-color: #DDBAAE;
+}
+.white {
+    border: none;
+    border-top: 10px dotted #AE6965;
+    margin: 0px;
+    background-color: #DCD4C1;
+}
+.colorful-line {
+    display: block;
+    /* Forces a line break */
+    background-color: #AE6965;
+    /* Red background color */
+    margin: 0px;
+    /* Adds space after the line */
+    padding: 10px;
+    /* Adds padding around the text */
+}
+
+/* ==== dialogue lines animation prep ==== */
+/* intro */
+.lineone {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 100px;
+    padding-top: 50px;
+    animation: marqueeAnimation 20s linear infinite;
+        /* apply animation */
+}
+
+/* elizabeth */
+.linetwo {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 100px;
+    padding-top: 50px;
+    animation: marqueeAnimation 20s linear infinite;
+    /* apply animation */
+    animation-delay: 5s;
+}
+.linethree {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 50px;
+    padding-bottom: 25px;
+    animation: marqueeAnimation 20s linear infinite;
+    /* apply animation */
+    animation-delay: 10s;
+}
+.linefour {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 100px;
+    padding-top: 50px;
+    animation: marqueeAnimation 20s linear infinite;
+    /* apply animation */
+    animation-delay: 15s;
+}
+.linesix {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 100px;
+    padding-top: 50px;
+    animation: marqueeAnimation 20s linear infinite;
+    /* apply animation */
+    animation-delay: 25s;
+}
+
+/* darcy */
+.linefive {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 100px;
+    padding-top: 50px;
+    animation: scrollright 20s linear infinite;
+    /* apply animation */
+    animation-delay: 20s;
+}
+.lineseven {
+    padding-left: 0 1rem;
+    /* starts the content fully off-screen on the right */
+    flex-shrink: 0;
+    height: 100px;
+    padding-top: 50px;
+    animation: scrollright 20s linear infinite;
+    /* apply animation */
+    animation-delay: 30s;
+}
+
+/* aesthetic tweaking for the dialogue */
+.intro {
+        background-color: #D6CE93;
+        color: #818263;
+        font-size: 30px;
+}
+.elizabeth {
+    background-color: #DDBAAE;
+    color: #F6EAD4;
+    font-size: 30px;
+}
+.darcy {
+    background-color: #DCD4C1;
+    color: #818263;
+    font-size: 30px;
+}
+
+/* animation */
+.marquee-container {
+    width: 100%;
+    /* or a specific width */
+    overflow: hidden;
+    /* hides content outside the container */
+    white-space: nowrap;
+    /* keeps content on a single line */
+    box-sizing: border-box;
+}
+@keyframes marqueeAnimation {
+    0% {
+        transform: translateX(100%);
+        /* starting position */
+    }
+
+    100% {
+        transform: translateX(-100%);
+        /* moves content fully off-screen to the left */
+    }
+}
+@keyframes scrollright {
+    0% {
+        transform: translateX(-100%);
+        /* starting position */
+    }
+
+    100% {
+        transform: translateX(100%);
+        /* moves content fully off-screen to the left */
+    }
+}
